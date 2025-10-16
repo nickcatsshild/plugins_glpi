@@ -61,3 +61,10 @@ Contribuições são bem-vindas! Siga estas etapas para contribuir:
 * **Nome:** Jeferson Penna Alves
 * **Versão:** 1.1.0
 * **Contato:** [jefersonpenna@gmail.com](mailto:jefersonpenna@gmail.com)
+
+## **Atualizações**
+
+- 2025-10-16
+	- Correção: Inicialização adequada do array `$menu` em `inc/menu.class.php` dentro de `getMenuContent()`, evitando erro de variável indefinida e garantindo retorno compatível com o GLPI (title, page, icon e options).
+	- Correção: Remoção de token inválido no topo de `front/index.php` que poderia causar erro de parse do PHP.
+	- Observação: Avisos de linter como `Undefined type 'CommonGLPI'` e `Undefined function '__'` são esperados fora do runtime do GLPI, onde essas dependências são resolvidas corretamente.
