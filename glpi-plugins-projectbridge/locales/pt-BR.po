@@ -1,0 +1,636 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ProjectBridge package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ProjectBridge 2.6.0\n"
+"Report-Msgid-Bugs-To: contact@probesys.com\n"
+"POT-Creation-Date: 2023-10-31 14:48+0100\n"
+"PO-Revision-Date: 2023-10-31 14:01+0000\n"
+"Last-Translator: fernando.lagrange <fernando.lagrange@probesys.com>\n"
+"Language-Team: Portuguese (Brazil) <http://i18n.probesys.com/projects/"
+"plugins-glpi/projectbridge/pt_BR/>\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.15.1\n"
+
+#: ../projectbridge/hook.php:313
+#: ../projectbridge/ajax/get_renewal_tickets.php:161
+msgctxt "projectbridge"
+msgid "Link tickets to renewal"
+msgstr "Vincular chamados para renovação"
+
+#: ../projectbridge/hook.php:367
+msgctxt "projectbridge"
+msgid "Please complete all renewal fields"
+msgstr "Por favor, preencha todos os campos de renovação"
+
+#: ../projectbridge/hook.php:400
+msgctxt "projectbridge"
+msgid "The contract has no start date. The project could not be created."
+msgstr ""
+"O contrato não possui nenhuma data de início. O projeto não pode ser criado."
+
+#: ../projectbridge/hook.php:448
+msgctxt "projectbridge"
+msgid ""
+"The correspondence for the status \"In progress\" has not been defined. The "
+"project could not be created."
+msgstr ""
+"A correspondência para o status “Em andamento” não foi definido. O projeto "
+"não pode ser criado."
+
+#: ../projectbridge/hook.php:515 ../projectbridge/inc/ticket.class.php:137
+msgctxt "projectbridge"
+msgid "Make the connection"
+msgstr "Fazer a conexão"
+
+#: ../projectbridge/hook.php:685 ../projectbridge/inc/entity.class.php:93
+msgctxt "projectbridge"
+msgid "Default contract"
+msgstr "Contrato padrão"
+
+#: ../projectbridge/hook.php:693
+msgctxt "projectbridge"
+msgid "Time not affected to a project task (hours)"
+msgstr "Tempo não afetado para uma tarefa de projeto (horas)"
+
+#: ../projectbridge/hook.php:716
+msgctxt "projectbridge"
+msgid "Project tasks"
+msgstr "Tarefas de projeto"
+
+#: ../projectbridge/hook.php:725
+msgctxt "projectbridge"
+msgid "ProjectTask status"
+msgstr "Status da ProjectTask"
+
+#: ../projectbridge/hook.php:734
+msgctxt "projectbridge"
+msgid "Is linked to a project task"
+msgstr "Está vinculada a uma tarefa de projeto"
+
+#: ../projectbridge/hook.php:742 ../projectbridge/hook.php:782
+msgctxt "projectbridge"
+msgid "Effective duration (hours)"
+msgstr "Duração real (horas)"
+
+#: ../projectbridge/hook.php:759
+msgctxt "projectbridge"
+msgid "Project name"
+msgstr "Nome do projeto"
+
+#: ../projectbridge/hook.php:767
+msgctxt "projectbridge"
+msgid "ProjectBridge project tasks"
+msgstr "Tarefas de projeto ProjectBridge"
+
+#: ../projectbridge/hook.php:790
+msgctxt "projectbridge"
+msgid "Planned duration (hours)"
+msgstr "Duração planejada (horas)"
+
+#: ../projectbridge/hook.php:798
+msgctxt "projectbridge"
+msgid "Last project task ?"
+msgstr "Última tarefa do projeto ?"
+
+#: ../projectbridge/hook.php:806
+msgctxt "projectbridge"
+msgid "Project status"
+msgstr "Status do projeto"
+
+#: ../projectbridge/hook.php:813
+msgctxt "projectbridge"
+msgid "Associate tickets"
+msgstr "Associar chamados"
+
+#: ../projectbridge/hook.php:820 ../projectbridge/inc/contract.class.php:257
+#: ../projectbridge/inc/contract.class.php:262
+msgctxt "projectbridge"
+msgid "Comsuption"
+msgstr "Consumido"
+
+#: ../projectbridge/hook.php:836
+msgctxt "projectbridge"
+msgid "Number of project tasks tickets"
+msgstr "Número de chamados de tarefas de projeto"
+
+#: ../projectbridge/hook.php:1533
+msgctxt "projectbridge"
+msgid "Delete the link with any project task"
+msgstr "Excluir o link com qualquer tarefa de projeto"
+
+#: ../projectbridge/hook.php:1536
+msgctxt "projectbridge"
+msgid "Force link to a project task"
+msgstr "Forçar link a uma tarefa de projeto"
+
+#: ../projectbridge/ajax/get_renewal_tickets.php:97
+msgctxt "projectbridge"
+msgid ""
+"Select tickets in the entity (not deleted and unrelated to a project task) "
+"that you want to link to the new task"
+msgstr ""
+"Selecionar chamados na entidade (não excluídos e não relacionados a uma "
+"tarefa de projeto) que você deseja relacionar a nova tarefa"
+
+#: ../projectbridge/front/config.form.php:84
+#: ../projectbridge/front/config.form.php:88
+msgctxt "projectbridge"
+msgid "ProjectBridge Configuration"
+msgstr "Configuração de ProjectBridge"
+
+#: ../projectbridge/front/config.form.php:116
+#: ../projectbridge/front/projecttask.php:35
+msgctxt "projectbridge"
+msgid "Project Tasks"
+msgstr "Tarefas do Projeto"
+
+#: ../projectbridge/front/config.form.php:122
+msgctxt "projectbridge"
+msgid "Status Configuration"
+msgstr "Configuração de status"
+
+#: ../projectbridge/front/config.form.php:128
+msgctxt "projectbridge"
+msgid "Please match the status names and their values in GLPI"
+msgstr "Por favor, correlacione os nomes de status e seus valores no GLPI"
+
+#: ../projectbridge/front/config.form.php:138
+msgctxt "projectbridge"
+msgid "Status name"
+msgstr "Nome do status"
+
+#: ../projectbridge/front/config.form.php:141
+msgctxt "projectbridge"
+msgid "Status type"
+msgstr "Tipo de status"
+
+#: ../projectbridge/front/config.form.php:144
+msgctxt "projectbridge"
+msgid "Corresponding status"
+msgstr "Status correspondente"
+
+#: ../projectbridge/front/config.form.php:220
+msgctxt "projectbridge"
+msgid "In progress"
+msgstr "Em andamento"
+
+#: ../projectbridge/front/config.form.php:248
+msgctxt "projectbridge"
+msgid "Renewal"
+msgstr "Renovação"
+
+#: ../projectbridge/front/config.form.php:294
+msgctxt "projectbridge"
+msgid "The selected user has no default email adress configured"
+msgstr "O usuário selecionado não possuí nenhum endereço de e-mail configurado"
+
+#: ../projectbridge/front/config.form.php:302
+msgctxt "projectbridge"
+msgid "People receiving alerts"
+msgstr "Pessoas recebendo alertas"
+
+#: ../projectbridge/front/config.form.php:344
+msgctxt "projectbridge"
+msgid "Nobody receive alerts"
+msgstr "Ninguém está recebendo alertas"
+
+#: ../projectbridge/front/config.form.php:372
+msgctxt "projectbridge"
+msgid "General config"
+msgstr "Configuração geral"
+
+#: ../projectbridge/front/config.form.php:394
+msgctxt "projectbridge"
+msgid "Count only public tasks in project"
+msgstr "Contabilizar apenas tarefas públicas no projeto"
+
+#: ../projectbridge/front/config.form.php:408
+msgctxt "projectbridge"
+msgid "Add contract selector on creating ticket form"
+msgstr "Adicionar seletor de contrato no formulário de criação de Chamados"
+
+#: ../projectbridge/front/config.form.php:424
+msgctxt "projectbridge"
+msgid "Contract selector on creating ticket form is required"
+msgstr "Adicionar seletor de contrato no formulário de criação de Chamados"
+
+#: ../projectbridge/front/config.form.php:440
+msgctxt "projectbridge"
+msgid "Global percentage quota to send alert notification"
+msgstr "Percentual de quota global para enviar notificações de alerta"
+
+#: ../projectbridge/front/config.form.php:473
+msgctxt "projectbridge"
+msgid "Elements from previous ticket to be associated with renewed ticket"
+msgstr "Elementos de chamados anteriores associados com a renovação do chamado"
+
+#: ../projectbridge/front/config.form.php:519
+msgctxt "projectbridge"
+msgid "Please activate the plugin or get the right of access"
+msgstr "Por favor, ative o plug-in ou obtenha o privilégio de acesso"
+
+#: ../projectbridge/inc/contract.class.php:115
+msgctxt "projectbridge"
+msgid "linking Project"
+msgstr "relacionando Projeto"
+
+#: ../projectbridge/inc/contract.class.php:164
+#: ../projectbridge/inc/contract.class.php:497
+msgctxt "projectbridge"
+msgid "Create project"
+msgstr "Criar projeto"
+
+#: ../projectbridge/inc/contract.class.php:215
+#: ../projectbridge/inc/ticket.class.php:133
+msgctxt "projectbridge"
+msgid "Access to linked project"
+msgstr "Acesso ao projeto vinculado"
+
+#: ../projectbridge/inc/contract.class.php:237
+msgctxt "projectbridge"
+msgid "Warning ! No associate projectTask with \"In progress\" status exist"
+msgstr "Aviso ! Não existe nenhuma tarefa de projeto com status “Em andamento”"
+
+#: ../projectbridge/inc/contract.class.php:278
+msgctxt "projectbridge"
+msgid "Expired in less than 24h"
+msgstr "Expirado em menos de 24h"
+
+#: ../projectbridge/inc/contract.class.php:280
+msgctxt "projectbridge"
+msgid "Expired in"
+msgstr "Expirado em"
+
+#: ../projectbridge/inc/contract.class.php:285
+msgctxt "projectbridge"
+msgid "Expired today"
+msgstr "Expirado hoje"
+
+#: ../projectbridge/inc/contract.class.php:287
+msgctxt "projectbridge"
+msgid "Expired since"
+msgstr "Expirado desde"
+
+#: ../projectbridge/inc/contract.class.php:295
+#: ../projectbridge/inc/contract.class.php:345
+msgctxt "projectbridge"
+msgid "Renew the contract"
+msgstr "Renovar o contrato"
+
+#: ../projectbridge/inc/contract.class.php:326
+#: ../projectbridge/inc/contract.class.php:598
+msgctxt "projectbridge"
+msgid "Number of hours"
+msgstr "Número de horas"
+
+#: ../projectbridge/inc/contract.class.php:334
+msgctxt "projectbridge"
+msgid "Confirm renewal"
+msgstr "Confirmar renovação"
+
+#: ../projectbridge/inc/contract.class.php:501
+msgctxt "projectbridge"
+msgid "Remember to refresh this page after creating the project"
+msgstr "Lembre-se de atualizar essa página após criar o projeto"
+
+#: ../projectbridge/inc/contract.class.php:666
+#, php-format
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the %1$s status."
+msgstr "Por favor, defina a correspondência para o status %1$s."
+
+#: ../projectbridge/inc/contract.class.php:821
+msgctxt "projectbridge"
+msgid ""
+"The match for the status \"In progress\" has not been defined. The contract "
+"could not be renewed."
+msgstr ""
+"A correspondência para o status “Em andamento” não foi definida. O contrato "
+"não pode ser renovado."
+
+#: ../projectbridge/inc/contract.class.php:1177
+#: ../projectbridge/inc/contract.class.php:1180
+msgctxt "projectbridge"
+msgid "Access to linked contract"
+msgstr "Acesso ao contrato vinculado"
+
+#: ../projectbridge/inc/contract.class.php:1180
+msgctxt "projectbridge"
+msgid "Link to contract nonexistent"
+msgstr "Vínculo inexistente ao contrato"
+
+#: ../projectbridge/inc/contract.class.php:1184
+msgctxt "projectbridge"
+msgid "No linked contract"
+msgstr "Nenhum contrato vinculado"
+
+#: ../projectbridge/inc/contract.class.php:1196
+msgctxt "projectbridge"
+msgid "ProjectBridge"
+msgstr "ProjectBridge"
+
+#: ../projectbridge/inc/contract.class.php:1220
+msgctxt "projectbridge"
+msgid "ProjectBridge Configurations"
+msgstr "Configurações de ProjectBridge"
+
+#: ../projectbridge/inc/contract.class.php:1224
+msgctxt "projectbridge"
+msgid "Percentage quota to send alert notification"
+msgstr "Percentual de quota para enviar notificação de alerta"
+
+#: ../projectbridge/inc/entity.class.php:100
+msgctxt "projectbridge"
+msgid "Default contract access"
+msgstr "Acesso padrão ao contrato"
+
+#: ../projectbridge/inc/entity.class.php:104
+msgctxt "projectbridge"
+msgid "Create a new contract"
+msgstr "Criar novo contrato"
+
+#: ../projectbridge/inc/entity.class.php:108
+msgctxt "projectbridge"
+msgid "Remember to refresh this page after creating the contract"
+msgstr "Lembre-se de atualizar a página após criar o contrato"
+
+#: ../projectbridge/inc/task.class.php:100
+msgctxt "projectbridge"
+msgid "Project task treatment"
+msgstr "Tratamento da tarefa de projeto"
+
+#: ../projectbridge/inc/task.class.php:106
+msgctxt "projectbridge"
+msgid "Update percentage counters performed in project tasks"
+msgstr "Atualizar contadores de porcentagem realizada em tarefas de projeto"
+
+#: ../projectbridge/inc/task.class.php:111
+msgctxt "projectbridge"
+msgid "Contract Alert to renew"
+msgstr "Alerta de Contrato para renovação"
+
+#: ../projectbridge/inc/task.class.php:116
+msgctxt "projectbridge"
+msgid "Send email alert containing contract with consumption over quota"
+msgstr ""
+"Enviar e-mail de alerta contendo o consumo do contrato em relação a quota"
+
+#: ../projectbridge/inc/task.class.php:140
+#: ../projectbridge/inc/task.class.php:824
+#: ../projectbridge/inc/task.class.php:927
+msgctxt "projectbridge"
+msgid "Plugin is not installed"
+msgstr "Plug-in não instalado"
+
+#: ../projectbridge/inc/task.class.php:149
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the \"Closed\" status."
+msgstr "Por favor, defina a correspondência para o status “Fechado”."
+
+#: ../projectbridge/inc/task.class.php:156
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the \"Renewal\" status."
+msgstr "Por favor, defina a correspondência para o status “Renovação”."
+
+#: ../projectbridge/inc/task.class.php:287
+msgctxt "projectbridge"
+msgid "This ticket comes from an automatic copy of the ticket"
+msgstr "O chamado vem de uma cópia automática do chamado"
+
+#: ../projectbridge/inc/task.class.php:287
+msgctxt "projectbridge"
+msgid ""
+"following the overtaking of hours or the expiry of the maintenance contract"
+msgstr ""
+"na sequência da ultrapassagem do número de horas ou da expiração da duração "
+"do contrato"
+
+#: ../projectbridge/inc/task.class.php:528
+msgctxt "projectbridge"
+msgid "find"
+msgstr "encontrar"
+
+#: ../projectbridge/inc/task.class.php:528
+#: ../projectbridge/inc/task.class.php:830
+#: ../projectbridge/inc/task.class.php:933
+msgctxt "projectbridge"
+msgid "person(s) to alert"
+msgstr "pessoa(s) a serem alertas"
+
+#: ../projectbridge/inc/task.class.php:557
+msgctxt "projectbridge"
+msgid "Hello"
+msgstr "Olá"
+
+#: ../projectbridge/inc/task.class.php:559
+msgctxt "projectbridge"
+msgid "The open task of the project"
+msgstr "A tarefa aberta do projeto"
+
+#: ../projectbridge/inc/task.class.php:559
+msgctxt "projectbridge"
+msgid "just closed"
+msgstr "foi fechada"
+
+#: ../projectbridge/inc/task.class.php:569
+msgctxt "projectbridge"
+msgid "Reason"
+msgstr "Razão"
+
+#: ../projectbridge/inc/task.class.php:571
+msgctxt "projectbridge"
+msgid "Expired_period"
+msgstr "Período_expirado"
+
+#: ../projectbridge/inc/task.class.php:573
+msgctxt "projectbridge"
+msgid "Overtaking_minutes_credit"
+msgstr "Número_de_minutos_ultrapassados"
+
+#: ../projectbridge/inc/task.class.php:600
+msgctxt "projectbridge"
+msgid "Adjustment ticket"
+msgstr "Ajustes de chamado"
+
+#: ../projectbridge/inc/task.class.php:601
+msgctxt "projectbridge"
+msgid "Time Adjustment ticket"
+msgstr "Ajuste de Tempo do chamado"
+
+#: ../projectbridge/inc/task.class.php:615
+msgctxt "projectbridge"
+msgid "Adjustment task"
+msgstr "Ajuste de tarefa"
+
+#: ../projectbridge/inc/task.class.php:672
+msgctxt "projectbridge"
+msgid "re-calculuation for projectTask"
+msgstr "re-cálculo para a tarefa de chamado"
+
+#: ../projectbridge/inc/task.class.php:834
+#: ../projectbridge/inc/task.class.php:836
+#: ../projectbridge/inc/task.class.php:840
+msgctxt "projectbridge"
+msgid "contract(s) to renew"
+msgstr "contrato(s) para renovação"
+
+#: ../projectbridge/inc/task.class.php:874
+msgctxt "projectbridge"
+msgid "Expected end date"
+msgstr "Data estimada de término"
+
+#: ../projectbridge/inc/task.class.php:901
+msgctxt "projectbridge"
+msgid "This Email is send automatically by the plugin projectBridge"
+msgstr "Esse e-mail foi enviado automaticamente pelo plug-in projectBridge"
+
+#: ../projectbridge/inc/task.class.php:938
+#: ../projectbridge/inc/task.class.php:942
+msgctxt "projectbridge"
+msgid "Contract(s) over limit quota alert"
+msgstr "Contrato(s) que ultrapassaram a quota de alerta"
+
+#: ../projectbridge/inc/task.class.php:956
+msgctxt "projectbridge"
+msgid "Quota"
+msgstr "Quota"
+
+#: ../projectbridge/inc/task.class.php:970
+msgctxt "projectbridge"
+msgid "This Email si send automacitly by the plugin projectBridge"
+msgstr "Esse e-mail foi enviado automaticamente pelo plug-in projectBridge"
+
+#: ../projectbridge/inc/ticket.class.php:124
+msgctxt "projectbridge"
+msgid "Related project"
+msgstr "Projetos relacionados"
+
+#: ../projectbridge/inc/ticket.class.php:351
+msgctxt "projectbridge"
+msgid "Link(s) with project task(s) deleted"
+msgstr "Vínculo(s) com tarefa(s) de projeto(s) excluídas"
+
+#~ msgid "Plugin"
+#~ msgid_plural "Plugins"
+#~ msgstr[0] "Plug-in"
+#~ msgstr[1] "Plugins"
+
+#~ msgid "Task"
+#~ msgid_plural "Tasks"
+#~ msgstr[0] "Tarefa"
+#~ msgstr[1] "Tarefas"
+
+#~ msgid "Ticket"
+#~ msgid_plural "Tickets"
+#~ msgstr[0] "Chamado"
+#~ msgstr[1] "Chamados"
+
+#~ msgid "Followup"
+#~ msgid_plural "Followup"
+#~ msgstr[0] "Acompanhamento"
+#~ msgstr[1] "Acompanhamentos"
+
+#~ msgid "Document"
+#~ msgid_plural "Documents"
+#~ msgstr[0] "Documento"
+#~ msgstr[1] "Documentos"
+
+#~ msgid "Solution"
+#~ msgid_plural "Solutions"
+#~ msgstr[0] "Solução"
+#~ msgstr[1] "Soluções"
+
+#~ msgid "Requester group"
+#~ msgid_plural "Requester groups"
+#~ msgstr[0] "Grupo requerente"
+#~ msgstr[1] "Grupos requerentes"
+
+#, fuzzy
+#~| msgid "Requester user"
+#~| msgid_plural "Requester users"
+#~ msgid "Requester user"
+#~ msgstr "Usuário requerente"
+
+#, fuzzy
+#~| msgid "Watcher user"
+#~| msgid_plural "Watcher users"
+#~ msgid "Watcher user"
+#~ msgstr "Usuário observador"
+
+#~ msgid "Watcher group"
+#~ msgid_plural "Watcher groups"
+#~ msgstr[0] "Grupo observador"
+#~ msgstr[1] "Grupos observadores"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Project Tasks"
+#~ msgid "project Task"
+#~ msgstr "Tarefas do Projeto"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "just closed"
+#~ msgid "closed"
+#~ msgstr "foi fechada"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Project tasks"
+#~ msgid "Project task"
+#~ msgstr "Tarefas de projeto"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Effective duration (hours)"
+#~ msgid "Effective duration"
+#~ msgstr "Duração real (horas)"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Planned duration (hours)"
+#~ msgid "Planned duration"
+#~ msgstr "Duração planejada (horas)"
+
+#~ msgid "Hour"
+#~ msgid_plural "Hours"
+#~ msgstr[0] "Hora"
+#~ msgstr[1] "Horas"
+
+#~ msgid "Day"
+#~ msgid_plural "Days"
+#~ msgstr[0] "Dia"
+#~ msgstr[1] "Dias"
+
+#, fuzzy
+#~| msgid "Solution"
+#~| msgid_plural "Solutions"
+#~ msgid "Duration"
+#~ msgstr "Solução"
+
+#~ msgid "month"
+#~ msgid_plural "months"
+#~ msgstr[0] "mês"
+#~ msgstr[1] "meses"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Access to linked contract"
+#~ msgid "Associated contract"
+#~ msgstr "Acesso ao contrato vinculado"
+
+#~ msgctxt "projectbridge"
+#~ msgid "Please define the correspondence of the \""
+#~ msgstr "Por favor, defina a correspondência do “"
+
+#~ msgctxt "projectbridge"
+#~ msgid "tasks with time"
+#~ msgstr "tarefas com tempo"

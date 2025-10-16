@@ -1,0 +1,29 @@
+{
+  "name": "ddurieux-glpi-app",
+  "version": "2.1.0",
+  "description": "Plugin GLPI description",
+  "scripts": {
+    "build": "grafana-toolkit plugin:build",
+    "test": "grafana-toolkit plugin:test",
+    "dev": "grafana-toolkit plugin:dev",
+    "watch": "grafana-toolkit plugin:dev --watch"
+  },
+  "author": "David Durieux",
+  "license": "AGPL-3.0-or-later",
+  "devDependencies": {
+    "@grafana/data": "9.2.5",
+    "@grafana/toolkit": "9.2.5",
+    "@grafana/ui": "9.2.5",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@types/lodash": "4.14.189"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "@grafana/runtime": "9.2.5",
+    "sanitize-html": "2.7.3",
+    "striptags": "^3.1.1"
+  }
+}

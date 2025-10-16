@@ -1,0 +1,71 @@
+# TicketMail default translation file
+# Copyright (C) 2015-2022
+# This file is distributed under the same license as the plugin_ticketmail package.
+#
+#, fuzzy
+msgid   ""
+msgstr  "Project-Id-Version: TicketMail\n"
+        "Report-Msgid-Bugs-To: contact@probesys.com\n"
+        "POT-Creation-Date: 2022-10-04 17:45+0200\n"
+        "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+        "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+        "Language-Team: LANGUAGE <LL@li.org>\n"
+        "Language: \n"
+        "MIME-Version: 1.0\n"
+        "Content-Type: text/plain; charset=CHARSET\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#: inc/profile.class.php:69
+msgctxt "ticketmail"
+msgid   "User rights management"
+msgstr  ""
+
+#: inc/profile.class.php:72
+msgctxt "ticketmail"
+msgid   "Tab display"
+msgstr  ""
+
+#: inc/profile.class.php:93
+msgctxt "ticketmail"
+msgid   "Ticket-mail"
+msgstr  ""
+
+#: inc/profile.class.php:117
+msgctxt "ticketmail"
+msgid   "Send"
+msgstr  ""
+
+#: inc/profile.class.php:129
+msgctxt "ticketmail"
+msgid   "Content of the initial ticket"
+msgstr  ""
+
+#: inc/profile.class.php:138
+msgctxt "ticketmail"
+msgid   "Ticket tasks and followups associate to the ticket"
+msgstr  ""
+
+#: inc/profile.class.php:173
+msgctxt "ticketmail"
+msgid   "Send ticket information by email"
+msgstr  ""
+
+#: inc/profile.class.php:176
+msgctxt "ticketmail"
+msgid   "To"
+msgstr  ""
+
+#: inc/profile.class.php:189
+msgctxt "ticketmail"
+msgid   "Hide private tasks and private followups"
+msgstr  ""
+
+#: inc/profile.class.php:193
+msgctxt "ticketmail"
+msgid   "Subject"
+msgstr  ""
+
+#: inc/profile.class.php:199
+msgctxt "ticketmail"
+msgid   "Message"
+msgstr  ""

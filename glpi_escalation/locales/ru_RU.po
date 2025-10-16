@@ -1,0 +1,93 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-12-07 08:48+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: David Durieux <d.durieux@siprossii.com>, 2016\n"
+"Language-Team: Russian (Russia) (https://www.transifex.com/ddurieux/teams/27986/ru_RU/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: setup.php:151
+msgid "Your GLPI version not compatible, require 0.85/0.90"
+msgstr ""
+
+#: inc/config.class.php:76 inc/group_group.class.php:70
+#: inc/group_group.class.php:78 inc/group_group.class.php:137
+#: inc/group_group.class.php:330 inc/profile.class.php:163
+msgid "Escalation"
+msgstr "Эскалация"
+
+#: inc/config.class.php:128
+msgid "Unique assigned to technician"
+msgstr ""
+
+#: inc/config.class.php:146
+msgid "Workflow"
+msgstr "Рабочий процесс"
+
+#: inc/config.class.php:170
+msgid "Unique assigned to technician group"
+msgstr ""
+
+#: inc/config.class.php:188
+msgid "Limit requester groups from writer groups"
+msgstr "Отделить группу заказчиков от группы автора"
+
+#: inc/group_group.class.php:156 inc/group_group.class.php:261
+msgid "Escalation to group"
+msgstr "Эскалация на группу"
+
+#: inc/group_group.class.php:173 inc/group_group.class.php:189
+msgid "Create child ticket"
+msgstr "Создать дочернюю заявку"
+
+#: inc/group_group.class.php:202
+msgid "Escalation to technician"
+msgstr "Эскалация на специалиста"
+
+#: inc/group_group.class.php:218
+msgid "SLA to use"
+msgstr "Использовать SLA"
+
+#: inc/group_group.class.php:235
+msgid "Technician group assigned"
+msgstr "Группа специалистов назначена"
+
+#: inc/group_group.class.php:418
+msgid "Select techicians group"
+msgstr "Выбрать группу специалистов"
+
+#: inc/profile.class.php:168
+msgid "Bypass workflow"
+msgstr "Игнорировать рабочий процесс"
+
+#: inc/profile.class.php:174 inc/ticketcopy.class.php:62
+msgid "Copy ticket"
+msgstr "Копировать заявку"
+
+#: inc/profile.class.php:185
+msgid "Create child ticket when escalation (workflow)"
+msgstr "Создать дочернюю заявку при эскалации(рабочий процесс)"
+
+#: inc/ticketcopy.class.php:98
+msgid "Copy ticket (fields list to copy)"
+msgstr "Копировать заявку (список полей для копирования)"
+
+#: inc/ticketcopy.class.php:106
+msgid "See all fields"
+msgstr "Видеть все поля"
+
+#: inc/ticketcopy.class.php:114
+msgid "Link to ticket"
+msgstr "Ссылка на заявку"

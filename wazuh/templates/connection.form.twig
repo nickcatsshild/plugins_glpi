@@ -1,0 +1,69 @@
+{% extends "generic_show_form.html.twig" %}
+{% import 'components/form/fields_macros.html.twig' as fields %}
+{% import '@wazuh/wazuh_fields_macros.html.twig' as wazuh_fields %}
+
+
+{% block form_fields %}
+    {% set rand = random() %}
+
+    {{ fields.textField('name', item.fields['name'], __('Connection Name', 'wazuh'), {
+        'rand': rand
+    }) }}
+    {{ fields.textField('server_url', item.fields['server_url'], __('Wazuh Server URL', 'wazuh'), {
+        'rand': rand
+    }) }}
+    {{ fields.textField('api_port', item.fields['api_port'], __('API Port', 'wazuh'), {
+        'rand': rand
+    }) }}
+    {{ fields.textField('api_username', item.fields['api_username'], __('API Username', 'wazuh'), {
+        'rand': rand
+    }) }}
+    
+    {{ wazuh_fields.passwordFieldWithToggle(
+        'api_password',
+        item.fields['api_password'],
+        __('API Password', 'wazuh'),
+        {'rand': rand}
+    ) }}
+    
+    {{ fields.numberField('sync_interval', item.fields['sync_interval'], __('Synchronization Interval (seconds)', 'wazuh'), {
+        'rand': rand
+    }) }}
+
+    {{ fields.textField('indexer_url', item.fields['indexer_url'], __('Indexer Server URL', 'wazuh'), {
+        'rand': rand
+    }) }}
+    {{ fields.textField('indexer_port', item.fields['indexer_port'], __('Indexer API Port', 'wazuh'), {
+        'rand': rand
+    }) }}
+    {{ fields.textField('indexer_user', item.fields['indexer_user'], __('Indexer API Username', 'wazuh'), {
+        'rand': rand
+    }) }}
+
+    {{ wazuh_fields.passwordFieldWithToggle(
+        'indexer_password',
+        item.fields['indexer_password'],
+        __('Indexer API Password', 'wazuh'),
+        {'rand': rand}
+    ) }}
+    
+    {{ fields.dropdownField('\ITILCategory', 'itilcategories_id', item.fields['itilcategories_id'], __('Category', 'wazuh'), {
+        'rand': rand
+    }) }}
+
+    {{ fields.checkboxField('is_conn_active', item.fields['is_conn_active'], __('Active', 'wazuh'), {
+        'rand': rand
+    }) }}
+
+    <div class="d-flex flex-row gap-2 justify-content-end">
+        <button type="button" id="action-button" class="btn btn-secondary gap-2" onclick="wazuhTestApiConnection(this, '{{ csrf_token() }}', '{{ rand }}');">
+            <i class="fas fa-spinner fa-spin d-none"></i>
+            {{ button_text|default('API Test') }}
+        </button>
+
+        <button type="button" id="action-button" class="btn btn-secondary gap-2" onclick="wazuhTestIndexerConnection(this, '{{ csrf_token() }}', '{{ rand }}');">
+            <i class="fas fa-spinner fa-spin d-none"></i>
+            {{ button_text|default('Indexer Test') }}
+        </button>
+    </div>
+{% endblock %}

@@ -1,0 +1,581 @@
+# Project Bridge POT file
+# Copyright (C) 2019 Probesys
+# This file is distributed under the same license as the ProjectBridge package.
+# Probesys <contact@probesys.com>, 2019
+msgid ""
+msgstr ""
+"Project-Id-Version: ProjectBridge 2.4RC3\n"
+"Report-Msgid-Bugs-To: contact@probesys.com\n"
+"POT-Creation-Date: 2023-10-31 14:48+0100\n"
+"PO-Revision-Date: 2023-10-31 14:54+0000\n"
+"Last-Translator: fernando.lagrange <fernando.lagrange@probesys.com>\n"
+"Language-Team: Czech <http://i18n.probesys.com/projects/plugins-glpi/"
+"projectbridge/cs/>\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Weblate 4.15.1\n"
+
+#: ../projectbridge/hook.php:313
+#: ../projectbridge/ajax/get_renewal_tickets.php:161
+msgctxt "projectbridge"
+msgid "Link tickets to renewal"
+msgstr "Propojit požadavky s obnovením"
+
+#: ../projectbridge/hook.php:367
+msgctxt "projectbridge"
+msgid "Please complete all renewal fields"
+msgstr ""
+
+#: ../projectbridge/hook.php:400
+msgctxt "projectbridge"
+msgid "The contract has no start date. The project could not be created."
+msgstr ""
+"Shoda pro stav „Probíhá“ nebyla definována. Smlouvu proto nebylo možné "
+"obnovit."
+
+#: ../projectbridge/hook.php:448
+msgctxt "projectbridge"
+msgid ""
+"The correspondence for the status \"In progress\" has not been defined. The "
+"project could not be created."
+msgstr ""
+"Shoda pro stav „Probíhá“ nebyla definována. Smlouvu proto nebylo možné "
+"obnovit."
+
+#: ../projectbridge/hook.php:515 ../projectbridge/inc/ticket.class.php:137
+msgctxt "projectbridge"
+msgid "Make the connection"
+msgstr "Vytvořit propojení"
+
+#: ../projectbridge/hook.php:685 ../projectbridge/inc/entity.class.php:93
+msgctxt "projectbridge"
+msgid "Default contract"
+msgstr "Výchozí smlouva"
+
+#: ../projectbridge/hook.php:693
+msgctxt "projectbridge"
+msgid "Time not affected to a project task (hours)"
+msgstr "Vynutit propojení s úkolem projektu"
+
+#: ../projectbridge/hook.php:716
+msgctxt "projectbridge"
+msgid "Project tasks"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/hook.php:725
+#, fuzzy
+msgctxt "projectbridge"
+msgid "ProjectTask status"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/hook.php:734
+msgctxt "projectbridge"
+msgid "Is linked to a project task"
+msgstr "Vynutit propojení s úkolem projektu"
+
+#: ../projectbridge/hook.php:742 ../projectbridge/hook.php:782
+msgctxt "projectbridge"
+msgid "Effective duration (hours)"
+msgstr ""
+
+#: ../projectbridge/hook.php:759
+msgctxt "projectbridge"
+msgid "Project name"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/hook.php:767
+msgctxt "projectbridge"
+msgid "ProjectBridge project tasks"
+msgstr "Úkoly projektu ProjectBridge"
+
+#: ../projectbridge/hook.php:790
+msgctxt "projectbridge"
+msgid "Planned duration (hours)"
+msgstr ""
+
+#: ../projectbridge/hook.php:798
+#, fuzzy
+msgctxt "projectbridge"
+msgid "Last project task ?"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/hook.php:806
+#, fuzzy
+msgctxt "projectbridge"
+msgid "Project status"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/hook.php:813
+#, fuzzy
+msgctxt "projectbridge"
+msgid "Associate tickets"
+msgstr "Požadavek na úpravu"
+
+#: ../projectbridge/hook.php:820 ../projectbridge/inc/contract.class.php:257
+#: ../projectbridge/inc/contract.class.php:262
+msgctxt "projectbridge"
+msgid "Comsuption"
+msgstr "Spotřeba"
+
+#: ../projectbridge/hook.php:836
+msgctxt "projectbridge"
+msgid "Number of project tasks tickets"
+msgstr ""
+
+#: ../projectbridge/hook.php:1533
+msgctxt "projectbridge"
+msgid "Delete the link with any project task"
+msgstr "Smazat jakékoli propojení s úkolem projektu"
+
+#: ../projectbridge/hook.php:1536
+msgctxt "projectbridge"
+msgid "Force link to a project task"
+msgstr "Vynutit propojení s úkolem projektu"
+
+#: ../projectbridge/ajax/get_renewal_tickets.php:97
+msgctxt "projectbridge"
+msgid ""
+"Select tickets in the entity (not deleted and unrelated to a project task) "
+"that you want to link to the new task"
+msgstr ""
+"Vyberte požadavky v entitě (nesmazané a nesouvisející s úkolem projektu), "
+"které chcete propojit s novým úkolem"
+
+#: ../projectbridge/front/config.form.php:84
+#: ../projectbridge/front/config.form.php:88
+msgctxt "projectbridge"
+msgid "ProjectBridge Configuration"
+msgstr "Nastavení ProjectBridge"
+
+#: ../projectbridge/front/config.form.php:116
+#: ../projectbridge/front/projecttask.php:35
+msgctxt "projectbridge"
+msgid "Project Tasks"
+msgstr "Úkoly projektu"
+
+#: ../projectbridge/front/config.form.php:122
+msgctxt "projectbridge"
+msgid "Status Configuration"
+msgstr "Nastavení stavu"
+
+#: ../projectbridge/front/config.form.php:128
+msgctxt "projectbridge"
+msgid "Please match the status names and their values in GLPI"
+msgstr "Používejte stejné názvy stavů, jaké mají hodnoty v GLPI"
+
+#: ../projectbridge/front/config.form.php:138
+msgctxt "projectbridge"
+msgid "Status name"
+msgstr "Název stavu"
+
+#: ../projectbridge/front/config.form.php:141
+msgctxt "projectbridge"
+msgid "Status type"
+msgstr "Typ stavu"
+
+#: ../projectbridge/front/config.form.php:144
+msgctxt "projectbridge"
+msgid "Corresponding status"
+msgstr "Odpovídající stav"
+
+#: ../projectbridge/front/config.form.php:220
+msgctxt "projectbridge"
+msgid "In progress"
+msgstr "Probíhá"
+
+#: ../projectbridge/front/config.form.php:248
+msgctxt "projectbridge"
+msgid "Renewal"
+msgstr "Obnovení"
+
+#: ../projectbridge/front/config.form.php:294
+msgctxt "projectbridge"
+msgid "The selected user has no default email adress configured"
+msgstr ""
+
+#: ../projectbridge/front/config.form.php:302
+msgctxt "projectbridge"
+msgid "People receiving alerts"
+msgstr "Lidí, kteří obdrží výstrahu"
+
+#: ../projectbridge/front/config.form.php:344
+msgctxt "projectbridge"
+msgid "Nobody receive alerts"
+msgstr "Výstrahu neobdrží nikdo"
+
+#: ../projectbridge/front/config.form.php:372
+msgctxt "projectbridge"
+msgid "General config"
+msgstr "Obecné nastavení"
+
+#: ../projectbridge/front/config.form.php:394
+msgctxt "projectbridge"
+msgid "Count only public tasks in project"
+msgstr "Spočítat pouze veřejné úkoly v projektu"
+
+#: ../projectbridge/front/config.form.php:408
+msgctxt "projectbridge"
+msgid "Add contract selector on creating ticket form"
+msgstr ""
+
+#: ../projectbridge/front/config.form.php:424
+msgctxt "projectbridge"
+msgid "Contract selector on creating ticket form is required"
+msgstr ""
+
+#: ../projectbridge/front/config.form.php:440
+msgctxt "projectbridge"
+msgid "Global percentage quota to send alert notification"
+msgstr ""
+
+#: ../projectbridge/front/config.form.php:473
+msgctxt "projectbridge"
+msgid "Elements from previous ticket to be associated with renewed ticket"
+msgstr ""
+
+#: ../projectbridge/front/config.form.php:519
+msgctxt "projectbridge"
+msgid "Please activate the plugin or get the right of access"
+msgstr "Aktivujte zásuvný modul nebo získejte oprávnění pro přístup k němu"
+
+#: ../projectbridge/inc/contract.class.php:115
+msgctxt "projectbridge"
+msgid "linking Project"
+msgstr "propojuje se projekt"
+
+#: ../projectbridge/inc/contract.class.php:164
+#: ../projectbridge/inc/contract.class.php:497
+msgctxt "projectbridge"
+msgid "Create project"
+msgstr "Vytvořit projekt"
+
+#: ../projectbridge/inc/contract.class.php:215
+#: ../projectbridge/inc/ticket.class.php:133
+msgctxt "projectbridge"
+msgid "Access to linked project"
+msgstr "Přístup k propojeným projektům"
+
+#: ../projectbridge/inc/contract.class.php:237
+msgctxt "projectbridge"
+msgid "Warning ! No associate projectTask with \"In progress\" status exist"
+msgstr ""
+"Varování! Neexistují žádné související úkoly projektu ve stavu „Zpracovávání“"
+
+#: ../projectbridge/inc/contract.class.php:278
+msgctxt "projectbridge"
+msgid "Expired in less than 24h"
+msgstr "Platnost skončí za méně než 24 hodin"
+
+#: ../projectbridge/inc/contract.class.php:280
+msgctxt "projectbridge"
+msgid "Expired in"
+msgstr "Platnost skončila v"
+
+#: ../projectbridge/inc/contract.class.php:285
+msgctxt "projectbridge"
+msgid "Expired today"
+msgstr "Platnost skončila dnes"
+
+#: ../projectbridge/inc/contract.class.php:287
+msgctxt "projectbridge"
+msgid "Expired since"
+msgstr "Platnost skončila od"
+
+#: ../projectbridge/inc/contract.class.php:295
+#: ../projectbridge/inc/contract.class.php:345
+msgctxt "projectbridge"
+msgid "Renew the contract"
+msgstr "Obnovit smlouvu"
+
+#: ../projectbridge/inc/contract.class.php:326
+#: ../projectbridge/inc/contract.class.php:598
+msgctxt "projectbridge"
+msgid "Number of hours"
+msgstr "Počet hodin"
+
+#: ../projectbridge/inc/contract.class.php:334
+msgctxt "projectbridge"
+msgid "Confirm renewal"
+msgstr "Potvrdit obnovení"
+
+#: ../projectbridge/inc/contract.class.php:501
+msgctxt "projectbridge"
+msgid "Remember to refresh this page after creating the project"
+msgstr "Po vytvoření projektu nezapomeňte tuto stránku načíst znovu"
+
+#: ../projectbridge/inc/contract.class.php:666
+#, php-format
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the %1$s status."
+msgstr "Definujte korespondenci stavu %1$s."
+
+#: ../projectbridge/inc/contract.class.php:821
+msgctxt "projectbridge"
+msgid ""
+"The match for the status \"In progress\" has not been defined. The contract "
+"could not be renewed."
+msgstr ""
+"Shoda pro stav „Probíhá“ nebyla definována. Smlouvu proto nebylo možné "
+"obnovit."
+
+#: ../projectbridge/inc/contract.class.php:1177
+#: ../projectbridge/inc/contract.class.php:1180
+msgctxt "projectbridge"
+msgid "Access to linked contract"
+msgstr "Přístup k propojeným smlouvám"
+
+#: ../projectbridge/inc/contract.class.php:1180
+msgctxt "projectbridge"
+msgid "Link to contract nonexistent"
+msgstr "Propojení se smlouvou neexistuje"
+
+#: ../projectbridge/inc/contract.class.php:1184
+msgctxt "projectbridge"
+msgid "No linked contract"
+msgstr "Žádná propojená smlouva"
+
+#: ../projectbridge/inc/contract.class.php:1196
+#, fuzzy
+msgctxt "projectbridge"
+msgid "ProjectBridge"
+msgstr "Úkoly projektu ProjectBridge"
+
+#: ../projectbridge/inc/contract.class.php:1220
+#, fuzzy
+msgctxt "projectbridge"
+msgid "ProjectBridge Configurations"
+msgstr "Nastavení ProjectBridge"
+
+#: ../projectbridge/inc/contract.class.php:1224
+msgctxt "projectbridge"
+msgid "Percentage quota to send alert notification"
+msgstr ""
+
+#: ../projectbridge/inc/entity.class.php:100
+msgctxt "projectbridge"
+msgid "Default contract access"
+msgstr "Přístup k výchozí smlouvě"
+
+#: ../projectbridge/inc/entity.class.php:104
+msgctxt "projectbridge"
+msgid "Create a new contract"
+msgstr "Vytvořit novou smlouvu"
+
+#: ../projectbridge/inc/entity.class.php:108
+msgctxt "projectbridge"
+msgid "Remember to refresh this page after creating the contract"
+msgstr "Po vytvoření smlouvy nezapomeňte tuto stránku načíst znovu"
+
+#: ../projectbridge/inc/task.class.php:100
+msgctxt "projectbridge"
+msgid "Project task treatment"
+msgstr "Nakládání s úkolem projektu"
+
+#: ../projectbridge/inc/task.class.php:106
+msgctxt "projectbridge"
+msgid "Update percentage counters performed in project tasks"
+msgstr "Aktualizovat čítače procent provedených v úkolech projektu"
+
+#: ../projectbridge/inc/task.class.php:111
+msgctxt "projectbridge"
+msgid "Contract Alert to renew"
+msgstr "Výstraha ohledně obnovení smlouvy"
+
+#: ../projectbridge/inc/task.class.php:116
+msgctxt "projectbridge"
+msgid "Send email alert containing contract with consumption over quota"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:140
+#: ../projectbridge/inc/task.class.php:824
+#: ../projectbridge/inc/task.class.php:927
+msgctxt "projectbridge"
+msgid "Plugin is not installed"
+msgstr "Zásuvný modul není nainstalovaný"
+
+#: ../projectbridge/inc/task.class.php:149
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the \"Closed\" status."
+msgstr "Definujte korespondenci stavu „Uzavřeno“."
+
+#: ../projectbridge/inc/task.class.php:156
+msgctxt "projectbridge"
+msgid "Please define the correspondence of the \"Renewal\" status."
+msgstr "Definujte korespondenci stavu „Obnovení“."
+
+#: ../projectbridge/inc/task.class.php:287
+msgctxt "projectbridge"
+msgid "This ticket comes from an automatic copy of the ticket"
+msgstr "Tento požadavek pochází z automatické kopie požadavku"
+
+#: ../projectbridge/inc/task.class.php:287
+msgctxt "projectbridge"
+msgid ""
+"following the overtaking of hours or the expiry of the maintenance contract"
+msgstr "následuje překročení hodin nebo skončení platnosti smlouvy údržbě"
+
+#: ../projectbridge/inc/task.class.php:528
+msgctxt "projectbridge"
+msgid "find"
+msgstr "najít"
+
+#: ../projectbridge/inc/task.class.php:528
+#: ../projectbridge/inc/task.class.php:830
+#: ../projectbridge/inc/task.class.php:933
+msgctxt "projectbridge"
+msgid "person(s) to alert"
+msgstr "osoba/y, které upozornit"
+
+#: ../projectbridge/inc/task.class.php:557
+msgctxt "projectbridge"
+msgid "Hello"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:559
+msgctxt "projectbridge"
+msgid "The open task of the project"
+msgstr "Otevřený úkol projektu"
+
+#: ../projectbridge/inc/task.class.php:559
+msgctxt "projectbridge"
+msgid "just closed"
+msgstr "právě uzavřeno"
+
+#: ../projectbridge/inc/task.class.php:569
+msgctxt "projectbridge"
+msgid "Reason"
+msgstr "Důvod"
+
+#: ../projectbridge/inc/task.class.php:571
+#, fuzzy
+msgctxt "projectbridge"
+msgid "Expired_period"
+msgstr "Platnost skončila v"
+
+#: ../projectbridge/inc/task.class.php:573
+msgctxt "projectbridge"
+msgid "Overtaking_minutes_credit"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:600
+msgctxt "projectbridge"
+msgid "Adjustment ticket"
+msgstr "Požadavek na úpravu"
+
+#: ../projectbridge/inc/task.class.php:601
+msgctxt "projectbridge"
+msgid "Time Adjustment ticket"
+msgstr "Požadavek na úpravu času"
+
+#: ../projectbridge/inc/task.class.php:615
+msgctxt "projectbridge"
+msgid "Adjustment task"
+msgstr "Úkol úpravy"
+
+#: ../projectbridge/inc/task.class.php:672
+#, fuzzy
+msgctxt "projectbridge"
+msgid "re-calculuation for projectTask"
+msgstr "přepočítání pro úkol požadavku"
+
+#: ../projectbridge/inc/task.class.php:834
+#: ../projectbridge/inc/task.class.php:836
+#: ../projectbridge/inc/task.class.php:840
+msgctxt "projectbridge"
+msgid "contract(s) to renew"
+msgstr "smlouva/y, které obnovit"
+
+#: ../projectbridge/inc/task.class.php:874
+msgctxt "projectbridge"
+msgid "Expected end date"
+msgstr "Očekávaný datum skončení"
+
+#: ../projectbridge/inc/task.class.php:901
+msgctxt "projectbridge"
+msgid "This Email is send automatically by the plugin projectBridge"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:938
+#: ../projectbridge/inc/task.class.php:942
+msgctxt "projectbridge"
+msgid "Contract(s) over limit quota alert"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:956
+msgctxt "projectbridge"
+msgid "Quota"
+msgstr ""
+
+#: ../projectbridge/inc/task.class.php:970
+msgctxt "projectbridge"
+msgid "This Email si send automacitly by the plugin projectBridge"
+msgstr ""
+
+#: ../projectbridge/inc/ticket.class.php:124
+msgctxt "projectbridge"
+msgid "Related project"
+msgstr "Související projekt"
+
+#: ../projectbridge/inc/ticket.class.php:351
+msgctxt "projectbridge"
+msgid "Link(s) with project task(s) deleted"
+msgstr "Propojení s úkolem/y projektu smazáno/y"
+
+#, fuzzy
+#~ msgid "Solution"
+#~ msgid_plural "Solutions"
+#~ msgstr[0] "Spotřeba"
+#~ msgstr[1] "Spotřeba"
+#~ msgstr[2] "Spotřeba"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Project Tasks"
+#~ msgid "project Task"
+#~ msgstr "Úkoly projektu"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "just closed"
+#~ msgid "closed"
+#~ msgstr "právě uzavřeno"
+
+#, fuzzy
+#~ msgid "Project task"
+#~ msgstr "Úkoly projektu"
+
+#, fuzzy
+#~ msgid "Duration"
+#~ msgstr "Spotřeba"
+
+#, fuzzy
+#~| msgctxt "projectbridge"
+#~| msgid "Access to linked contract"
+#~ msgid "Associated contract"
+#~ msgstr "Přístup k propojeným smlouvám"
+
+#~ msgctxt "projectbridge"
+#~ msgid "Please define the correspondence of the \""
+#~ msgstr "Definujte korespondenci stavu „Uzavřeno“"
+
+#~ msgctxt "projectbridge"
+#~ msgid "tasks with time"
+#~ msgstr "úkol s časem"
+
+#~ msgctxt "projectbridge"
+#~ msgid "Overtaking"
+#~ msgstr "Překročení"
+
+#~ msgctxt "projectbridge"
+#~ msgid "Force to a contract"
+#~ msgstr "Vytvořit novou smlouvu"
+
+#~ msgid "Link to a project"
+#~ msgstr "Propojit s projektem"
+
+#~ msgctxt "projectbridge"
+#~ msgid "re-calculuation for ticket task"
+#~ msgstr "přepočítání pro úkol požadavku"

@@ -1,0 +1,590 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Kaya Zeren <kayazeren@gmail.com>, 2025
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-02 15:34+0000\n"
+"PO-Revision-Date: 2020-07-28 11:31+0000\n"
+"Last-Translator: Kaya Zeren <kayazeren@gmail.com>, 2025\n"
+"Language-Team: Turkish (Turkey) (https://app.transifex.com/infotelGLPI/teams/12376/tr_TR/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. TRANS : %d is the number of problems
+#: src/Release.php:3013
+#, php-format
+msgid "%d last release"
+msgid_plural "%d last releases"
+msgstr[0] "%d son sürüm"
+msgstr[1] "%d son sürüm"
+
+#: src/Finalization.php:222
+#, php-format
+msgid "%s  tests failed"
+msgstr "%s deneme tamamlanamadı"
+
+#: src/Finalization.php:209
+#, php-format
+msgid "%s / %s deploy tasks"
+msgstr "%s / %s dağıtım görevi"
+
+#: src/Finalization.php:191
+#, php-format
+msgid "%s / %s risks"
+msgstr "%s / %s risk"
+
+#: src/Finalization.php:200
+#, php-format
+msgid "%s / %s rollbacks"
+msgstr "%s / %s geri alma"
+
+#: src/Finalization.php:221
+#, php-format
+msgid "%s / %s tests"
+msgstr "%s / %s deneme"
+
+#: front/finalization.php:95 front/finalization.php:110
+#: src/Finalization.php:210
+#, php-format
+msgid "%s deploy tasks failed"
+msgstr "%s dağıtım görevi tamamlanamadı"
+
+#: front/finalization.php:98 front/finalization.php:113
+#, php-format
+msgid "%s tests failed"
+msgstr "%s deneme tamamlanamadı"
+
+#: templates/fields_panel.html.twig:150
+msgid "Actors"
+msgstr "Aktörler"
+
+#: templates/form_risk.html.twig:194 templates/form_rollback.html.twig:164
+#: templates/footer.html.twig:125 templates/footer.html.twig:127
+#: templates/form_deploytask.html.twig:377 templates/form_test.html.twig:236
+msgctxt "button"
+msgid "Add"
+msgstr "Ekle"
+
+#: src/Release.php:1249
+msgctxt "button"
+msgid "Add a deployment task"
+msgstr "Bir dağıtım görevi ekle"
+
+#: src/Release.php:1192
+msgctxt "button"
+msgid "Add a followup"
+msgstr "Bir izleme ekle"
+
+#: src/Change_Release.php:298
+msgid "Add a release"
+msgstr "Bir sürüm ekle"
+
+#: src/Release.php:1211
+msgctxt "button"
+msgid "Add a risk"
+msgstr "Bir risk ekle"
+
+#: src/Release.php:1230
+msgctxt "button"
+msgid "Add a rollback"
+msgstr "Bir geri alma eklem"
+
+#: src/Release.php:1268
+msgctxt "button"
+msgid "Add a test"
+msgstr "Bir deneme ekle"
+
+#: templates/fields_panel.html.twig:168
+msgid "Associated change"
+msgid_plural "Associated changes"
+msgstr[0] "İlişkili değişiklik"
+msgstr[1] "İlişkili değişiklikler"
+
+#: src/Testtemplate.php:199 templates/form_deploytask.html.twig:262
+#: templates/form_test.html.twig:190
+msgid "Associated risk"
+msgstr "İlişkili risk"
+
+#: src/Release.php:2428 src/Releasetemplate.php:1527
+msgid "Associated with"
+msgstr "Şununla ilişkili"
+
+#: src/Finalization.php:297
+msgid "Care all steps are not finish !"
+msgstr "Tamamlamadığım tüm adımlar hesaba katılsın!"
+
+#: templates/form_deploytask.html.twig:245
+msgid "Category"
+msgid_plural "Categories"
+msgstr[0] "Kategori"
+msgstr[1] "Kategoriler"
+
+#: src/Release.php:799
+msgid "Changes defined"
+msgstr "Tanımlanmış değişiklikler"
+
+#: templates/fields_panel.html.twig:89
+msgid "Child entities"
+msgstr "Alt birimler"
+
+#: src/NotificationTargetRelease.php:74
+msgid "Closure of a releases"
+msgstr "Bir sürümün kapatılması"
+
+#: src/Release.php:352 src/Releasetemplate.php:915
+#: templates/fields_panel.html.twig:250 templates/fields_panel.html.twig:262
+msgid "Communication"
+msgstr "İletişim"
+
+#: src/Release.php:367 src/Releasetemplate.php:920
+#: templates/fields_panel.html.twig:269
+msgid "Communication type"
+msgstr "İletişim türü"
+
+#: src/Review.php:272
+msgctxt "button"
+msgid "Conclude the review"
+msgstr "İncelemeyi sonlandır"
+
+#: templates/form_risk.html.twig:206 templates/form_rollback.html.twig:176
+#: templates/footer.html.twig:142 templates/form_deploytask.html.twig:406
+#: templates/form_test.html.twig:248
+msgid "Confirm the final deletion?"
+msgstr "Son silme onaylansın mı?"
+
+#: src/Review.php:164 src/NotificationTargetRelease.php:736
+msgid "Conforming realization"
+msgstr "Uyumlu gerçekleştirme"
+
+#: src/Release.php:2652 src/Releasetemplate.php:998
+msgid "Create a release"
+msgstr "Bir sürüm oluştur"
+
+#: templates/form_risk.html.twig:179
+msgid "Create a test from this risk"
+msgstr "Bu risk için bir deneme oluştur"
+
+#: src/Release.php:798
+msgid "Dates defined"
+msgstr "Tanımlanmış tarihler"
+
+#: templates/form_risk.html.twig:208 templates/form_rollback.html.twig:178
+#: templates/footer.html.twig:141 templates/footer.html.twig:144
+#: templates/form_deploytask.html.twig:408 templates/form_test.html.twig:250
+msgctxt "button"
+msgid "Delete permanently"
+msgstr "Kalıcı olarak sil"
+
+#: src/NotificationTargetRelease.php:75
+msgid "Deleting a releases"
+msgstr "Bir sürümün silinmesi"
+
+#: src/Deploytasktemplate.php:66
+msgid "Deploy Task template"
+msgid_plural "Deploy Task templates"
+msgstr[0] "Dağıtma görevi kalıbı"
+msgstr[1] "Dağıtma görevi kalıpları"
+
+#: src/Deploytasktemplate.php:82 src/Releasetemplate.php:207
+msgid "Deploy Task type"
+msgstr "Dağıtma görevi türü"
+
+#: src/Release.php:1984 src/Release.php:1986 src/Finalization.php:208
+#: src/NotificationTargetRelease.php:879 src/NotificationTargetRelease.php:899
+#: src/Deploytask.php:73 src/Releasetemplate.php:186
+#: src/Releasetemplate.php:754 src/Releasetemplate.php:1335
+#: src/Releasetemplate.php:1336 templates/timeline.html.twig:95
+msgid "Deploy task"
+msgid_plural "Deploy tasks"
+msgstr[0] "Dağıtma görevi"
+msgstr[1] "Dağıtma görevleri"
+
+#: src/TypeDeployTask.php:56 src/NotificationTargetRelease.php:841
+msgid "Deploy task type"
+msgid_plural "Deploy task types"
+msgstr[0] "Dağıtma görevi türü"
+msgstr[1] "Dağıtma görevi türleri"
+
+#: src/Release.php:802
+msgid "Deployment tasks in progress"
+msgstr "İşlenen dağıtma görevleri"
+
+#: src/Releasetemplate.php:154
+msgid "Description"
+msgstr "Açıklama"
+
+#: templates/form_risk.html.twig:51 templates/form_rollback.html.twig:51
+#: templates/form_deploytask.html.twig:46
+#: templates/form_deploytask.html.twig:53
+#: templates/form_deploytask.html.twig:60
+#: templates/form_deploytask.html.twig:288 templates/timeline.html.twig:121
+#: templates/form_test.html.twig:49 templates/form_test.html.twig:52
+#: templates/form_test.html.twig:55 templates/form_test.html.twig:216
+msgid "Done"
+msgstr "Bitti"
+
+#: templates/form_deploytask.html.twig:299
+msgid "Duration"
+msgstr "Süre"
+
+#: src/Release.php:806
+msgctxt "status"
+msgid "End"
+msgstr "Bitiş"
+
+#: templates/fields_panel.html.twig:64 templates/fields_panel.html.twig:78
+msgid "Entity"
+msgid_plural "Entities"
+msgstr[0] "Birim"
+msgstr[1] "Birimler"
+
+#: src/Release.php:807 src/Test.php:324 src/Test.php:363
+#: src/Deploytask.php:346 src/Deploytask.php:1105
+#: templates/form_deploytask.html.twig:49
+#: templates/form_deploytask.html.twig:56
+#: templates/form_deploytask.html.twig:63
+#: templates/form_deploytask.html.twig:289 templates/form_test.html.twig:50
+#: templates/form_test.html.twig:53 templates/form_test.html.twig:56
+#: templates/form_test.html.twig:217
+msgid "Failed"
+msgstr "Tamamlanamadı"
+
+#: src/Finalization.php:66
+msgid "Finalization"
+msgstr "Sonuçlandırma"
+
+#: src/Finalization.php:245 src/Finalization.php:250 src/Finalization.php:314
+msgid "Finalize"
+msgstr "Sonuçlandır"
+
+#: templates/timeline.html.twig:97
+msgid "Followup"
+msgstr "İzle"
+
+#: src/Release.php:2633 templates/fields_panel.html.twig:100
+msgid "For this change"
+msgstr "Bu değişikliği"
+
+#: src/Releasetemplate.php:2197
+msgid "Group in charge of the release"
+msgstr "Bu sürümden sorumlu grup"
+
+#: src/Review.php:176 src/NotificationTargetRelease.php:738
+msgid "Incidents during process"
+msgstr "İşlenirken çıkan sorunlar"
+
+#: src/Change_Release.php:61
+msgid "Link Release/Change"
+msgid_plural "Links Release/Change"
+msgstr[0] "Sürüm/Değişiklik bağlantısı"
+msgstr[1] "Sürüm/Değişiklik bağlantıları"
+
+#: src/Finalization.php:254 src/Finalization.php:259 src/Finalization.php:309
+msgid "Mark as failed"
+msgstr "Tamamlanmamış olarak işaretle"
+
+#: src/NotificationTargetRelease.php:72
+msgid "New release"
+msgstr "Yeni sürüm"
+
+#: src/Release.php:2474 src/Releasetemplate.php:1572
+msgid "No data available"
+msgstr "Kullanılabilecek bir veri yok"
+
+#: src/Release.php:3017 src/Release.php:3064
+msgid "No release found."
+msgstr "Herhangi bir sürüm bulunamadı."
+
+#: src/Releasetemplate.php:174 src/Releasetemplate.php:691
+#: src/Releasetemplate.php:857 templates/fields_panel.html.twig:215
+msgid "Non-working hours"
+msgstr "Çalışılmayan saatler"
+
+#: src/Finalization.php:229
+msgid "Not yet completed"
+msgstr "Henüz tamamlanmamış"
+
+#: src/Release.php:265 src/NotificationTargetRelease.php:721
+msgctxt "quantity"
+msgid "Number of risks"
+msgstr "Risk sayısı"
+
+#: src/Release.php:278 src/NotificationTargetRelease.php:727
+msgctxt "quantity"
+msgid "Number of rollbacks"
+msgstr "Geri alma sayısı"
+
+#: src/Release.php:305 src/NotificationTargetRelease.php:848
+msgctxt "quantity"
+msgid "Number of tasks"
+msgstr "Görev sayısı"
+
+#: src/Release.php:291 src/NotificationTargetRelease.php:734
+msgctxt "quantity"
+msgid "Number of tests"
+msgstr "Deneme sayısı"
+
+#: templates/fields_panel.html.twig:110
+msgid "Opening date"
+msgstr "Açılış tarihi"
+
+#: templates/form_deploytask.html.twig:364
+msgid "Plan this task"
+msgstr "Bu görevi planla"
+
+#: src/Change_Release.php:340 src/Releasetemplate.php:660
+#: templates/fields_panel.html.twig:117
+msgid "Pre-production planned date"
+msgstr "Planlanan üretim öncesi tarihi"
+
+#: src/Release.php:257 src/Releasetemplate.php:158
+msgid "Pre-production run date"
+msgstr "Üretim öncesi çalışma tarihi"
+
+#: src/Deploytasktemplate.php:269 templates/form_deploytask.html.twig:214
+msgid "Previous task"
+msgstr "Önceki görev"
+
+#: src/Releasetemplate.php:96
+msgid "Processing release"
+msgstr "Sürüm işleniyor"
+
+#: src/Change_Release.php:341 src/Releasetemplate.php:665
+#: templates/fields_panel.html.twig:124
+msgid "Production planned date"
+msgstr "Planlanan üretim zamanı"
+
+#: src/Release.php:327 src/Finalization.php:303 src/Releasetemplate.php:162
+msgid "Production run date"
+msgstr "Üretim çalışma tarihi"
+
+#: templates/footer.html.twig:148
+msgctxt "button"
+msgid "Put in trashbin"
+msgstr "Çöpe at"
+
+#: src/Change_Release.php:342 src/Review.php:154
+#: src/NotificationTargetRelease.php:735
+msgid "Real production run date"
+msgstr "Gerçek üretim çalışma tarihi"
+
+#: setup.php:112 front/change_release.form.php:52 src/Release.php:108
+#: src/Profile.php:60 src/NotificationTargetRelease.php:903
+#: src/Releasetemplate.php:971
+msgid "Release"
+msgid_plural "Releases"
+msgstr[0] "Sürüm"
+msgstr[1] "Sürümler"
+
+#: src/Release.php:2867 src/Releasetemplate.php:1609
+msgid "Release actions details"
+msgstr "Sürüm işlemleri bilgileri"
+
+#: src/Change_Release.php:339 src/Releasetemplate.php:651
+#: src/Releasetemplate.php:877
+msgid "Release area"
+msgstr "Sürüm bölgesi"
+
+#: src/Release.php:797
+msgid "Release area defined"
+msgstr "Tanımlanmış sürüm bölgeleri"
+
+#: front/finalization.php:37
+msgid "Release finalization"
+msgstr "Sürüm sonuçlandırma"
+
+#: src/Releasetemplate.php:83
+msgid "Release template"
+msgid_plural "Release templates"
+msgstr[0] "Sürüm kalıbı"
+msgstr[1] "Sürüm kalıpları"
+
+#: src/Release.php:3052
+msgid "Releases on linked items"
+msgstr "İlgili ögelerdeki sürümler"
+
+#: templates/footer.html.twig:135 templates/footer.html.twig:137
+msgctxt "button"
+msgid "Restore"
+msgstr "Geri yükle"
+
+#: src/Review.php:63
+msgid "Review"
+msgid_plural "Reviews"
+msgstr[0] "Değerlendirme"
+msgstr[1] "Değerlendirmeler"
+
+#: src/Release.php:805
+msgid "Reviewed"
+msgstr "Onaylanmış"
+
+#: src/Finalization.php:190 src/Deploytasktemplate.php:344
+#: src/Testtemplate.php:75 src/NotificationTargetRelease.php:754
+#: src/NotificationTargetRelease.php:881 src/NotificationTargetRelease.php:901
+#: src/Risk.php:56 templates/timeline.html.twig:91
+msgid "Risk"
+msgid_plural "Risk"
+msgstr[0] "Risk"
+msgstr[1] "Riskler"
+
+#: src/Risktemplate.php:66 templates/form_risk.html.twig:116
+msgid "Risk template"
+msgid_plural "Risk templates"
+msgstr[0] "Risk kalıbı"
+msgstr[1] "Risk kalıpları"
+
+#: src/TypeRisk.php:54 src/NotificationTargetRelease.php:719
+#: src/Risktemplate.php:168 templates/form_risk.html.twig:143
+msgid "Risk type"
+msgid_plural "Risk types"
+msgstr[0] "Risk türü"
+msgstr[1] "Risk türleri"
+
+#: src/Release.php:800
+msgid "Risks defined"
+msgstr "Tanımlanmış riskler"
+
+#: src/Finalization.php:199 src/NotificationTargetRelease.php:755
+#: src/NotificationTargetRelease.php:756 src/NotificationTargetRelease.php:882
+#: src/NotificationTargetRelease.php:902 src/Rollback.php:58
+#: src/Releasetemplate.php:182 src/Releasetemplate.php:729
+#: templates/timeline.html.twig:93
+msgid "Rollback"
+msgid_plural "Rollbacks"
+msgstr[0] "Geri alma"
+msgstr[1] "Geri almalar"
+
+#: src/Rollbacktemplate.php:61 templates/form_rollback.html.twig:116
+msgid "Rollback template"
+msgid_plural "Rollback templates"
+msgstr[0] "Geri alma kalıbı"
+msgstr[1] "Geri alma kalıpları"
+
+#: src/Release.php:801
+msgid "Rollbacks defined"
+msgstr "Tanımlanmış geri almalar"
+
+#: templates/form_risk.html.twig:201 templates/form_rollback.html.twig:171
+#: templates/footer.html.twig:165 templates/footer.html.twig:167
+#: templates/form_deploytask.html.twig:401 templates/form_test.html.twig:243
+msgctxt "button"
+msgid "Save"
+msgstr "Kaydet"
+
+#: src/Release.php:335 src/Change_Release.php:343 src/Releasetemplate.php:166
+#: src/Releasetemplate.php:677 src/Releasetemplate.php:889
+#: templates/fields_panel.html.twig:196 templates/fields_panel.html.twig:208
+msgid "Service shutdown"
+msgstr "Hizmet durdurma"
+
+#: src/Release.php:343 src/Releasetemplate.php:170 src/Releasetemplate.php:684
+#: src/Releasetemplate.php:906 templates/fields_panel.html.twig:222
+msgid "Service shutdown details"
+msgstr "Hizmet durdurma bilgileri"
+
+#: templates/form_deploytask.html.twig:380
+msgid "Set the status to pending"
+msgstr "Durumu bekliyor olarak ayarla"
+
+#: templates/form_deploytask.html.twig:284 templates/form_test.html.twig:212
+msgid "Status"
+msgstr "Durum"
+
+#: templates/timeline.html.twig:193
+msgid "Task"
+msgid_plural "Tasks"
+msgstr[0] "Görev"
+msgstr[1] "Görevler"
+
+#: templates/form_deploytask.html.twig:169
+msgid "Task template"
+msgid_plural "Task templates"
+msgstr[0] "Görev kalıbı"
+msgstr[1] "Görev kalıpları"
+
+#: src/Review.php:189
+msgid "Technical Support Document"
+msgstr "Teknik destek belgesi"
+
+#: src/Finalization.php:220 src/Test.php:60
+#: src/NotificationTargetRelease.php:880 src/NotificationTargetRelease.php:900
+#: src/Releasetemplate.php:178 src/Releasetemplate.php:705
+#: templates/timeline.html.twig:89
+msgid "Test"
+msgid_plural "Tests"
+msgstr[0] "Deneme"
+msgstr[1] "Denemeler"
+
+#: src/Testtemplate.php:61 templates/form_test.html.twig:128
+msgid "Test template"
+msgid_plural "Test templates"
+msgstr[0] "Deneme kalıbı"
+msgstr[1] "Deneme kalıpları"
+
+#: src/Testtemplate.php:70 src/Testtemplate.php:179
+#: src/NotificationTargetRelease.php:732 src/TypeTest.php:54
+#: templates/form_test.html.twig:155
+msgid "Test type"
+msgid_plural "Test types"
+msgstr[0] "Deneme türü"
+msgstr[1] "Deneme türleri"
+
+#: src/Release.php:803
+msgid "Tests in progress"
+msgstr "İşlenen denemeler"
+
+#: front/finalization.php:74
+msgid "The release has been finalized"
+msgstr "Sürüm sonuçlandırıldı"
+
+#: templates/filter_timeline.html.twig:89
+msgid "Timeline filter"
+msgstr "Zaman akışı süzgeci"
+
+#: templates/form_risk.html.twig:134 templates/form_rollback.html.twig:134
+#: templates/form_deploytask.html.twig:188 templates/form_test.html.twig:146
+msgid "Title"
+msgstr "Başlık"
+
+#: templates/form_risk.html.twig:49 templates/form_rollback.html.twig:49
+#: templates/form_deploytask.html.twig:287 templates/timeline.html.twig:119
+#: templates/form_test.html.twig:215
+msgid "To do"
+msgstr "Yapılacak iş"
+
+#: src/Release.php:804
+msgid "To finalized"
+msgstr "Sonuçlandırılacak"
+
+#: templates/footer.html.twig:113
+msgid "Toggle panels width"
+msgstr "Pano genişliğini değiştir"
+
+#: src/NotificationTargetRelease.php:73
+msgid "Update of a release"
+msgstr "Bir sürümün güncellemesi"
+
+#: templates/timeline.html.twig:199
+msgid "Validation"
+msgid_plural "Validations"
+msgstr[0] "Doğrulama"
+msgstr[1] "Doğrulamalar"
+
+#: templates/filter_timeline.html.twig:122
+msgid "View TODO list"
+msgstr "Yapılacak işler listesini görüntüle"
+
+#: templates/footer.html.twig:86
+msgid "View other actions"
+msgstr "Diğer işlemleri görüntüle"
