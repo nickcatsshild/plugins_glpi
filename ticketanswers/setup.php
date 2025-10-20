@@ -3,6 +3,7 @@
   -------------------------------------------------------------------------
   Ticket Answers
   Copyright (C) 2023 by Jeferson Penna Alves
+  Copyright (C) 2023-2024 by Luis A. Scremin
   -------------------------------------------------------------------------
   LICENSE
   This file is part of Ticket Answers.
@@ -53,10 +54,10 @@ function plugin_version_ticketanswers() {
     return [
        'name'           => 'Ticket Answers',
        'version'        => PLUGIN_TICKETANSWERS_VERSION,
-       'author'         => 'Jeferson Penna Alves',
+       'author'         => 'Luis A. Scremin',
        'license'        => 'GPLv2+',
-       'homepage'       => 'https://github.com/jefersonalves/ticketanswers',
-       'minGlpiVersion' => '9.5'
+       'homepage'       => 'https://github.com/nickcatsshild/plugins_glpi/ticketanswers',
+       'minGlpiVersion' => '10.0'
     ];
 }
 
@@ -64,7 +65,7 @@ function plugin_version_ticketanswers() {
   * Verificação de requisitos
   */
 function plugin_ticketanswers_check_prerequisites() {
-    if (version_compare(GLPI_VERSION, '9.5', 'lt')) {
+    if (version_compare(GLPI_VERSION, '10.0', 'lt')) {
        return false;
     }
     return true;

@@ -28,7 +28,8 @@ O Plugin Ticket Answers para GLPI foi desenvolvido para otimizar o gerenciamento
 ## **Requisitos do Sistema**
 
 * **GLPI:** Compatível com versões 10.0.0 a 10.0.18.
-* **PHP:** Versão mínima recomendada 7.4.
+* **GLPI:** Compatível com as versões 10.x e 11.x.
+* **PHP:** Versão 7.4 ou superior.
 * **Banco de Dados:** MySQL/MariaDB.
 
 ## **Instalação**
